@@ -1,0 +1,29 @@
+# Web Framework
+streamlit
+
+# Google Generative AI
+google-generativeai
+
+# LangChain Core & Community Components
+langchain
+langchain-community
+
+# Vector Store (Facebook AI Similarity Search)
+# Use faiss-gpu if you have a compatible GPU and CUDA installed
+faiss-cpu
+
+# Sentence Transformers for embeddings
+sentence-transformers
+
+# PDF Generation
+reportlab
+ 
+
+
+# for text to speech
+base64
+
+
+# NOTE: The HuggingFaceEmbeddings will download the
+# 'sentence-transformers/all-MiniLM-L6-v2' model on its first run.
+# This does not need to be included in the requirements file.
